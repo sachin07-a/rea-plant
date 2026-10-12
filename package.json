@@ -1,0 +1,18 @@
+{
+  "name": "dex-plant",
+  "version": "1.0.0",
+  "description": "DEX Focus & Garden App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "dex",
+    "pomodoro",
+    "garden",
+    "productivity"
+  ],
+  "author": "",
+  "license": "ISC"
+}
