@@ -11,7 +11,6 @@
   <p align="center">
     <a href="https://app.dex.space/"><img src="https://img.shields.io/badge/Live_App-app.dex.space-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
     <a href="#getting-started"><img src="https://img.shields.io/badge/Node.js-16+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /></a>
-    <a href="#license"><img src="https://img.shields.io/badge/License-ISC-f59e0b?style=for-the-badge" alt="License" /></a>
     <a href="https://github.com/sachin07-a/rea-plant/stargazers"><img src="https://img.shields.io/github/stars/sachin07-a/rea-plant?style=for-the-badge&color=ec4899" alt="GitHub Stars" /></a>
   </p>
 
