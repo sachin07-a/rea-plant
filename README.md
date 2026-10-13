@@ -247,9 +247,7 @@ Contributions, feature suggestions, and artwork additions are warmly welcomed!
 
 ---
 
-## 📄 License
 
-Distributed under the **ISC License**. See `package.json` for details.
 
 <div align="center">
   <sub>Crafted with 💚 for mindful learners, builders, and deep workers everywhere.</sub>
