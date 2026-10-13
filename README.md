@@ -174,7 +174,7 @@ Follow these steps to run DEX locally on your machine:
 | **Typography** | Google Fonts | `Roboto Flex`, `Space Grotesk`, `Roboto Mono`, `Lobster Two` |
 | **Server** | Node.js Built-in HTTP Server | Zero-dependency SPA static server with client-side route fallback |
 | **Storage & Auth** | LocalStorage & Supabase | Offline-first local persistence + optional cross-device cloud sync |
-| **Payments** | Razorpay Integration | Secure checkout support for premium garden aesthetics & themes |
+| **Payments** | nill | Secure checkout support for premium garden aesthetics & themes |
 
 ---
 
